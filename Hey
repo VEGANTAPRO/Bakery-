@@ -1,1 +1,309 @@
 hurry up!
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kumaun Bakers - रोहिणी, दिल्ली | Rohini, Delhi</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}body{font-family:'Poppins',sans-serif;line-height:1.6;color:#333}.container{max-width:1200px;margin:0 auto;padding:0 20px}.header{background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.1);position:fixed;width:100%;top:0;z-index:1000}.navbar{padding:1rem 0}.nav-container{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;justify-content:space-between;align-items:center}.logo h2{color:#d4a574;font-size:1.8rem}.nav-menu{display:flex;list-style:none;gap:2rem}.nav-menu a{text-decoration:none;color:#333;font-weight:500;transition:color .3s}.nav-menu a:hover{color:#d4a574}.hamburger{display:none;flex-direction:column;cursor:pointer}.hamburger span{width:25px;height:3px;background:#333;margin:3px 0;transition:.3s}.lang-btn{background:#f8f9fa;border:2px solid #d4a574;padding:8px 16px;border-radius:25px;cursor:pointer;font-weight:500}.lang-btn .hi{display:none}.cart-icon{position:relative;cursor:pointer;font-size:1.5rem;color:#d4a574}.cart-icon #cartCount{position:absolute;top:-8px;right:-8px;background:#d4a574;color:white;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.8rem}.hero{background:linear-gradient(135deg,#d4a574 0%,#e6b98a 100%);height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:white;position:relative;overflow:hidden}.hero-content{max-width:800px;z-index:2;position:relative}.hero h1{font-size:4rem;font-weight:700;margin-bottom:1rem;text-shadow:2px 2px 4px rgba(0,0,0,.3)}.hero p{font-size:1.3rem;margin-bottom:2rem;opacity:.95}.cta-btn{padding:15px 30px;border:none;border-radius:50px;font-size:1.1rem;font-weight:600;cursor:pointer;transition:all .3s;margin:0 10px}.cta-btn.primary{background:#fff;color:#d4a574}.cta-btn.primary:hover{transform:translateY(-3px);box-shadow:0 10px 25px rgba(0,0,0,.2)}.cta-btn.secondary{background:transparent;color:white;border:2px solid white}.cta-btn.secondary:hover{background:white;color:#d4a574}.ratings{display:flex;gap:2rem;justify-content:center;margin-top:2rem;flex-wrap:wrap}.rating-item{background:rgba(255,255,255,.2);padding:10px 20px;border-radius:25px;backdrop-filter:blur(10px)}.rating{color:#ffd700;font-weight:700;font-size:1.2rem}.store-info{background:#f8f9fa;padding:4rem 0}.store-details{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem}.store-card{background:white;padding:2rem;border-radius:15px;box-shadow:0 5px 20px rgba(0,0,0,.1);text-align:center}.store-card h3{color:#d4a574;margin-bottom:1rem}.section-title{text-align:center;font-size:2.5rem;margin-bottom:3rem;color:#333}.category-tabs{display:flex;justify-content:center;gap:1rem;margin-bottom:3rem;flex-wrap:wrap}.tab-btn{padding:12px 24px;border:2px solid #d4a574;background:white;border-radius:25px;cursor:pointer;transition:all .3s}.tab-btn.active,.tab-btn:hover{background:#d4a574;color:white}.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:2rem}.product-card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.1);transition:transform .3s,box-shadow .3s;cursor:pointer}.product-card:hover{transform:translateY(-10px);box-shadow:0 20px 40px rgba(0,0,0,.2)}.product-image{height:200px;background:#f0f0f0;position:relative;overflow:hidden}.product-image img{width:100%;height:100%;object-fit:cover}.featured{position:absolute;top:10px;right:10px;background:#ffd700;color:#333;padding:5px 10px;border-radius:15px;font-size:.8rem;font-weight:600}.product-info{padding:1.5rem}.product-info h3{font-size:1.3rem;margin-bottom:.5rem;color:#333}.product-hindi{font-size:1rem;color:#d4a574;margin-bottom:.5rem}.product-price{font-size:1.5rem;font-weight:700;color:#d4a574;margin-bottom:1rem}.add-to-cart{width:100%;padding:12px;background:#d4a574;color:white;border:none;border-radius:8px;font-size:1rem;font-weight:600;cursor:pointer;transition:background .3s}.add-to-cart:hover{background:#b5895b}.about-section{padding:5rem 0;background:#f8f9fa}.about-content{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}.about-text h2{font-size:2.5rem;margin-bottom:1.5rem;color:#333}.about-text p{font-size:1.1rem;margin-bottom:2rem;color:#666}.features{display:flex;gap:2rem;flex-wrap:wrap}.feature{display:flex;align-items:center;gap:.5rem;color:#d4a574;font-weight:500}.image-placeholder{width:100%;height:400px;background:linear-gradient(45deg,#d4a574,#e6b98a);border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:4rem;color:white}.contact-section{padding:5rem 0}.contact-content{display:grid;grid-template-columns:1fr 1fr;gap:4rem}.contact-item{display:flex;align-items:flex-start;gap:1rem;margin-bottom:2rem}.contact-item i{font-size:1.5rem;color:#d4a574;margin-top:.2rem}.order-form{background:white;padding:2rem;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,.1)}.order-form h3{margin-bottom:1.5rem;color:#333}.order-form input,.order-form textarea{width:100%;padding:12px;margin-bottom:1rem;border:2px solid #e0e0e0;border-radius:8px;font-size:1rem}.order-form button{width:100%;padding:15px;background:#d4a574;color:white;border:none;border-radius:8px;font-size:1.1rem;font-weight:600;cursor:pointer}.footer{background:#333;color:white;padding:3rem 0 1rem}.footer-content{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem;margin-bottom:2rem}.footer-section h3,.footer-section h4{margin-bottom:1rem;color:#d4a574}.footer-section a{color:#ccc;text-decoration:none;display:block;margin-bottom:.5rem;transition:color .3s}.footer-section a:hover{color:#d4a574}.footer-bottom{text-align:center;padding-top:2rem;border-top:1px solid #555;color:#ccc}.modal{display:none;position:fixed;z-index:2000;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,.5)}.modal-content{background:white;margin:5% auto;padding:2rem;border-radius:15px;width:90%;max-width:500px;max-height:80vh;overflow-y:auto;position:relative}.close{position:absolute;right:20px;top:15px;font-size:2rem;cursor:pointer;color:#999}.close:hover{color:#333}.cart-item{display:flex;justify-content:space-between;align-items:center;padding:1rem 0;border-bottom:1px solid #eee}.checkout-btn{width:100%;padding:15px;background:#d4a574;color:white;border:none;border-radius:8px;font-size:1.1rem;font-weight:600;cursor:pointer;margin-top:1rem}@media (max-width:768px){.hamburger{display:flex}.nav-menu{position:fixed;left:-100%;top:70px;flex-direction:column;background:white;width:100%;text-align:center;transition:.3s;box-shadow:0 10px 27px rgba(0,0,0,.05);padding:2rem 0}.nav-menu.active{left:0}.hero h1{font-size:2.5rem}.hero p{font-size:1.1rem}.about-content,.contact-content{grid-template-columns:1fr;gap:2rem}.category-tabs{justify-content:flex-start;overflow-x:auto;padding-bottom:10px}.ratings{flex-direction:column;gap:1rem}.store-details{grid-template-columns:1fr}}@media (max-width:480px){.hero h1{font-size:2rem}.products-grid{grid-template-columns:1fr}}
+    </style>
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2><i class="fas fa-birthday-cake"></i> Kumaun Bakers</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger"><span></span><span></span><span></span></div>
+                <div class="language-toggle">
+                    <button id="langToggle" class="lang-btn">
+                        <span class="en">EN</span>
+                        <span class="hi">हिं</span>
+                    </button>
+                </div>
+                <div class="cart-icon" onclick="showCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cartCount">0</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="english-text">Kumaun Bakers</h1>
+            <h1 class="hindi-text" style="display:none">कुमाऊं बेकर्स</h1>
+            <p class="english-text">⭐ Top Rated Bakery in Rohini • Freshly Baked Daily • 4.1★ (287+ Reviews)</p>
+            <p class="hindi-text" style="display:none">⭐ रोहिणी की सबसे अच्छी बेकरी • ताज़ा बेक्ड • 4.1★ (287+ समीक्षाएँ)</p>
+            <div class="hero-buttons">
+                <button class="cta-btn primary" onclick="orderNow()">📞 Order Now</button>
+                <button class="cta-btn secondary" onclick="scrollToMenu()">🍰 View Menu</button>
+            </div>
+            <div class="ratings">
+                <div class="rating-item"><span class="rating">★ 4.1</span> (287)</div>
+                <div class="rating-item"><span class="rating">★ 4.0</span> Zomato</div>
+                <div class="rating-item"><span class="rating">★ 4.1</span> Justdial</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="store-info">
+        <div class="container">
+            <h2 class="section-title english-text">🏪 Visit Us</h2>
+            <h2 class="section-title hindi-text" style="display:none">🏪 हमें मिलें</h2>
+            <div class="store-details">
+                <div class="store-card">
+                    <h3><i class="fas fa-map-marker-alt"></i> Rohini Branch</h3>
+                    <p><strong>Shop 141, Pocket 17</strong><br>Sector 24, Rohini<br>New Delhi<br>Gali no 53 E, 2nd 60 Feet Rd</p>
+                </div>
+                <div class="store-card">
+                    <h3><i class="fas fa-map-marker-alt"></i> Kalkaji Branch</h3>
+                    <p>Govindpuri Extension<br>Kalkaji, New Delhi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title english-text">🍰 Our Menu</h2>
+            <h2 class="section-title hindi-text" style="display:none">🍰 हमारा मेनू</h2>
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="all">All</button>
+                <button class="tab-btn" data-category="cakes">Cakes</button>
+                <button class="tab-btn" data-category="pastries">Pastries</button>
+                <button class="tab-btn" data-category="bread">Bread</button>
+                <button class="tab-btn" data-category="snacks">Snacks</button>
+            </div>
+            <div id="products-grid" class="products-grid">
+                <!-- Products loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="english-text">About Kumaun Bakers</h2>
+                    <h2 class="hindi-text" style="display:none">कुमाऊं बेकर्स के बारे में</h2>
+                    <p class="english-text">✅ Established in Rohini Sector 24<br>✅ Delhi's Top Rated Bakery 4.1★<br>✅ Freshly Baked Daily with Love!</p>
+                    <p class="hindi-text" style="display:none">✅ रोहिणी सेक्टर 24 में स्थापित<br>✅ दिल्ली की टॉप रेटेड बेकरी 4.1★<br>✅ रोज़ाना ताज़ा बेक्ड!</p>
+                    <div class="features">
+                        <div class="feature"><i class="fas fa-shipping-fast"></i><span class="english-text">Free Delivery</span><span class="hindi-text" style="display:none">मुफ्त डिलीवरी</span></div>
+                        <div class="feature"><i class="fas fa-clock"></i><span>10 AM - 10 PM</span></div>
+                        <div class="feature"><i class="fas fa-award"></i><span>Top Rated</span></div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder"><i class="fas fa-birthday-cake"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title english-text">📞 Contact Us</h2>
+            <h2 class="section-title hindi-text" style="display:none">📞 संपर्क करें</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+91-XXXXXXXXXX</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>kumaunbakers@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <p>10:00 AM - 10:00 PM Daily</p>
+                    </div>
+                </div>
+                <div class="order-form">
+                    <h3 class="english-text">Quick Order</h3>
+                    <h3 class="hindi-text" style="display:none">तुरंत ऑर्डर</h3>
+                    <form id="orderForm">
+                        <input type="text" placeholder="Your Name / आपका नाम" required>
+                        <input type="tel" placeholder="Phone Number / फोन नंबर" required>
+                        <textarea placeholder="Order Details / ऑर्डर विवरण" rows="3" required></textarea>
+                        <button type="submit">🚀 Place Order / ऑर्डर करें</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kumaun Bakers</h3>
+                    <p>Shop 141, Pocket 17<br>Sector 24, Rohini<br>New Delhi - 110086</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#contact">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Order Online</h4>
+                    <a href="#">Zomato</a><a href="#">Justdial</a><a href="#">Mappls</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kumaun Bakers. All rights reserved. | Made with ❤️ for Rohini</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeCart()">&times;</span>
+            <h2>🛒 Shopping Cart</h2>
+            <div id="cartItems"></div>
+            <div class="cart-total">
+                <strong>Total: ₹<span id="cartTotal">0</span></strong>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">✅ Checkout & Place Order</button>
+        </div>
+    </div>
+
+    <script>
+        // 🔥 COMPLETE WEBSITE LOGIC (Backend + Frontend)
+        let products=[],cart=[],isHindi=false;
+        
+        // Sample Products Data (No Backend Required)
+        const sampleProducts=[
+            {_id:1,name:'Black Forest Cake',hindiName:'ब्लैक फॉरेस्ट केक',price:650,category:'cakes',image:'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&fit=crop',isFeatured:!0,desc:'Rich chocolate with cherries'},
+            {_id:2,name:'Butterscotch Pastry',hindiName:'बटरस्कॉच पेस्ट्री',price:80,category:'pastries',image:'https://images.unsplash.com/photo-1577655129622-3e3e8c8ee662?w=400&fit=crop',desc:'Creamy delight'},
+            {_id:3,name:'Fresh Bread Loaf',hindiName:'ताजा ब्रेड',price:45,category:'bread',image:'https://images.unsplash.com/photo-1598516868405-5c72c0b914c2?w=400&fit=crop',desc:'Daily fresh'},
+            {_id:4,name:'Chocolate Donut',hindiName:'चॉकलेट डोनट',price:35,category:'snacks',image:'https://images.unsplash.com/photo-1571171638498-8969c2a46e90?w=400&fit=crop',desc:'Glazed perfection'},
+            {_id:5,name:'Red Velvet Cake',hindiName:'रेड वेलवेट केक',price:750,category:'cakes',image:'https://images.unsplash.com/photo-1615718174306-7f248f192f93?w=400&fit=crop',isFeatured:!0},
+            {_id:6,name:'Pineapple Pastry',hindiName:'पाइनएप्पल पेस्ट्री',price:75,category:'pastries',image:'https://images.unsplash.com/photo-1562440499-64e164b2e8ae?w=400&fit=crop'},
+            {_id:7,name:'Pav Bhaji Bun',hindiName:'पाव भाजी बुन',price:25,category:'bread',image:'https://images.unsplash.com/photo-1621996346565-e3dbc353d2e5?w=400&fit=crop'},
+            {_id:8,name:'Cream Roll',hindiName:'क्रीम रोल',price:40,category:'snacks',image:'https://images.unsplash.com/photo-1588717757639-6ff3a0f28ca5?w=400&fit=crop'}
+        ];
+        
+        // Initialize App
+        document.addEventListener('DOMContentLoaded',()=>{
+            products=sampleProducts;
+            renderProducts(products);
+            setupEvents();
+        });
+        
+        function setupEvents(){
+            document.getElementById('langToggle').onclick=toggleLang;
+            document.querySelector('.hamburger').onclick=()=>document.querySelector('.nav-menu').classList.toggle('active');
+            document.querySelectorAll('.tab-btn').forEach(btn=>btn.onclick=e=>filterCategory(e));
+            document.getElementById('orderForm').onsubmit=e=>orderSubmit(e);
+            document.querySelector('.close').onclick=()=>document.getElementById('cartModal').style.display='none';
+            window.onclick=e=>e.target.id==='cartModal'&&(document.getElementById('cartModal').style.display='none');
+            document.querySelectorAll('a[href^="#"]').forEach(a=>a.onclick=e=>{e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'})});
+        }
+        
+        function toggleLang(){
+            isHindi=!isHindi;
+            document.querySelector('.lang-btn .en').style.display=isHindi?'none':'inline';
+            document.querySelector('.lang-btn .hi').style.display=isHindi?'inline':'none';
+            document.querySelectorAll('.hindi-text').forEach(el=>el.style.display=isHindi?'block':'none');
+            document.querySelectorAll('.english-text').forEach(el=>el.style.display=isHindi?'none':'block');
+        }
+        
+        function renderProducts(prods){
+            document.getElementById('products-grid').innerHTML=prods.map(p=>`
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="${p.image}" alt="${p.name}" onerror="this.src='https://via.placeholder.com/300x200/d4a574/fff?text=${p.name}'">
+                        ${p.isFeatured?'<span class="featured">⭐ Featured</span>':''}
+                    </div>
+                    <div class="product-info">
+                        <h3 class="english-text">${p.name}</h3>
+                        <h3 class="hindi-text" style="display:none">${p.hindiName}</h3>
+                        <div class="product-price">₹${p.price}</div>
+                        <button class="add-to-cart" onclick="addToCart(${p._id})">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+        
+        function filterCategory(e){
+            document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+            e.target.classList.add('active');
+            const cat=e.target.dataset.category;
+            renderProducts(cat==='all'?products:products.filter(p=>p.category===cat));
+        }
+        
+        function addToCart(id){
+            const prod=products.find(p=>p._id===id);
+            const existing=cart.find(item=>item._id===id);
+            existing?existing.quantity++:cart.push({...prod,quantity:1});
+            updateCartUI();
+            showToast('✅ Added to cart!');
+        }
+        
+        function updateCartUI(){
+            const total=cart.reduce((sum,item)=>sum+item.price*item.quantity,0);
+            document.getElementById('cartTotal').textContent=total.toFixed(0);
+            document.getElementById('cartCount').textContent=cart.reduce((sum,item)=>sum+item.quantity,0);
+        }
+        
+        function showCart(){
+            document.getElementById('cartItems').innerHTML=cart.length?cart.map(item=>`
+                <div class="cart-item">
+                    <div><strong>${item.name}</strong> (x${item.quantity})</div>
+                    <div>₹${(item.price*item.quantity).toFixed(0)} 
+                        <button onclick="removeFromCart(${item._id})" style="margin-left:10px;color:#d4a574;border:none;background:none;font-size:1.2rem;cursor:pointer">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join(''):'<p style="text-align:center;padding:2rem;color:#666">🛒 Your cart is empty</p>';
+            document.getElementById('cartModal').style.display='block';
+        }
+        
+        function removeFromCart(id){
+            cart=cart.filter(item=>item._id!==id);
+            showCart();
+            updateCartUI();
+        }
+        
+        function checkout(){
+            if(cart.length===0){alert('🛒 Your cart is empty!');return}
+            alert(`🎉 Order Placed Successfully!\n\nTotal: ₹${document.getElementById('cartTotal').textContent}\nItems: ${cart.length}\n\n📞 We will call you in 10 mins!\nThank you for choosing Kumaun Bakers ❤️`);
+            cart=[];document.getElementById('cartModal').style.display='none';updateCartUI();
+        }
+        
+        function orderSubmit(e){
+            e.preventDefault();
+            alert('📞 Quick Order Received!\nWe will call you within 10 minutes.\nThank you! ❤️');
+            e.target.reset();
+        }
+        
+        function scrollToMenu(){document.getElementById('menu').scrollIntoView({behavior:'smooth'})}
+        function orderNow(){document.getElementById('contact').scrollIntoView({behavior:'smooth'})}
+        function closeCart(){document.getElementById('cartModal').style.display='none'}
+        
+        function showToast(msg){
+            const toast=document.createElement('div');
+            toast.style.cssText='position:fixed;top:100px;right:20px;background:#d4a574;color:white;padding:15px 20px;border-radius:8px;z-index:3000;animation:slideIn .3s ease;font-weight:500;box-shadow:0 10px 25px rgba(212,165,116,.4)';
+            toast.textContent=msg;
+            document.body.appendChild(toast);
+            setTimeout(()=>toast.remove(),3e3);
+        }
+    </script>
+</body>
+</html>
